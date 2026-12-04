@@ -1,7 +1,17 @@
 {
   "id": "2026-12-03-nsa-cisa-cifrado-poscuantico-avisos-ia",
-  "intentos": 1,
-  "estado": "error",
-  "ultimoError": "el contenedor 18136790764802330 quedó en ERROR",
-  "actualizadoEn": "2026-12-03T18:05:56-05:00"
+  "intentos": 2,
+  "estado": "publicada",
+  "ultimoError": "",
+  "actualizadoEn": "2026-12-04T06:20:14-05:00",
+  "publicadaEn": "2026-12-04T06:20:06-05:00",
+  "mediaId": "18142255453723647",
+  "permalink": "https://www.instagram.com/p/DghlQNLISQs/",
+  "historia": {
+    "intentos": 1,
+    "mediaId": "18138768973678928",
+    "estado": "publicada",
+    "publicadaEn": "2026-12-04T06:20:14-05:00",
+    "ultimoError": ""
+  }
 }
