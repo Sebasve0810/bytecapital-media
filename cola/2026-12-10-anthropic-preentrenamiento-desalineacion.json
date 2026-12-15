@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-10-anthropic-preentrenamiento-desalineacion",
+  "titulo": "Anthropic: los datos de preentrenamiento siembran conductas desalineadas",
+  "texto": "Anthropic dice que los datos de preentrenamiento aportan a conductas desalineadas de Claude. 🧠\n\nEn modelos de investigación, filtrar ~3% de los tokens bajó esas conductas de 1-2% a 0,3-0,9%. Ojo: son cifras de Anthropic, el filtrado no las elimina y varios vínculos son solo sugerentes.\n\n¿Crees que filtrar datos basta para una IA más segura? Cuéntanos 👇\n\nGuarda este post y síguenos para más de IA, tech y mercados.\n\n#inteligenciaartificial #anthropic #claude #seguridadia #alineacion #ia #tecnologia #bytecapital",
+  "imagenes": [
+    "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-10-anthropic-preentrenamiento-desalineacion/01.jpg",
+    "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-10-anthropic-preentrenamiento-desalineacion/02.jpg",
+    "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-10-anthropic-preentrenamiento-desalineacion/03.jpg",
+    "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-10-anthropic-preentrenamiento-desalineacion/04.jpg"
+  ],
+  "historia": "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-10-anthropic-preentrenamiento-desalineacion/historia.jpg",
+  "creadoEn": "2026-12-10T23:30:00Z",
+  "encoladoEn": "2026-12-15T06:42:49-05:00"
+}
