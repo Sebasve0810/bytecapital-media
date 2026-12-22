@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-20-anthropic-rattle-lenguaje-verificado",
+  "titulo": "Anthropic publica Rattle, un lenguaje para probar que el código de IA es correcto",
+  "texto": "Anthropic publicó Rattle, un lenguaje tipo Rust para probar con matemáticas que el código escrito por IA hace lo que dice. 🛡️\n\nOjo: es una vista previa de investigación, sin mantenimiento ni auditoría de seguridad, y solo funciona en x86-64 con Linux.\n\n¿Crees que la IA escribirá la mayoría del código del futuro, con pruebas incluidas?\n\nGuarda este post y síguenos para más de IA, tech y mercados.\n\n#inteligenciaartificial #anthropic #claude #programacion #ia #tecnologia #noticiastech #bytecapital",
+  "imagenes": [
+    "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-20-anthropic-rattle-lenguaje-verificado/01.jpg",
+    "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-20-anthropic-rattle-lenguaje-verificado/02.jpg",
+    "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-20-anthropic-rattle-lenguaje-verificado/03.jpg",
+    "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-20-anthropic-rattle-lenguaje-verificado/04.jpg"
+  ],
+  "historia": "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-20-anthropic-rattle-lenguaje-verificado/historia.jpg",
+  "creadoEn": "2026-12-20T14:15:00Z",
+  "encoladoEn": "2026-12-22T06:42:15-05:00"
+}
