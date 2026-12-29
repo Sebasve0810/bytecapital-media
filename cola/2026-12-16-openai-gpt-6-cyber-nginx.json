@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-16-openai-gpt-6-cyber-nginx",
+  "titulo": "OpenAI: GPT-6 Cyber logra ejecutar código en un servidor NGINX de prueba",
+  "texto": "OpenAI probó a GPT-6 Cyber contra una falla de NGINX y el modelo logró ejecutar código en todas las corridas. 🔐\nMatiz: fue en un servidor de pruebas, con el código fuente y una falla que ya daba lectura de memoria. F5 ya publicó parches.\n¿La IA hará más fuerte o más débil la ciberseguridad?\nGuarda este post y síguenos para más de IA, tech y mercados.\n\n#inteligenciaartificial #tecnologia #ciberseguridad #openai #gpt6 #noticiastech #ia #bytecapital",
+  "imagenes": [
+    "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-16-openai-gpt-6-cyber-nginx/01.jpg",
+    "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-16-openai-gpt-6-cyber-nginx/02.jpg",
+    "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-16-openai-gpt-6-cyber-nginx/03.jpg",
+    "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-16-openai-gpt-6-cyber-nginx/04.jpg"
+  ],
+  "historia": "https://raw.githubusercontent.com/Sebasve0810/bytecapital-media/main/posts/2026-12-16-openai-gpt-6-cyber-nginx/historia.jpg",
+  "creadoEn": "2026-12-16T20:30:00Z",
+  "encoladoEn": "2026-12-29T06:45:09-05:00"
+}
